@@ -1,0 +1,39 @@
+sogem-react-fastapi-postgres/
+|
+|-- frontend/                         REACT + VITE
+|   |-- public/assets/                photos, videos, original logos
+|   |-- src/
+|   |   |-- components/
+|   |   |   |-- Site.jsx             public website
+|   |   |   |-- ContactModal.jsx     quote/contact form
+|   |   |   `-- AdminPanel.jsx       hidden local admin UI
+|   |   |-- App.jsx                  routing/content loading
+|   |   |-- api.js                   FastAPI client
+|   |   |-- defaultContent.js        offline/fallback content
+|   |   |-- main.jsx                 React entry point
+|   |   `-- styles.css               design + animations
+|   |-- package.json
+|   `-- vite.config.js
+|
+|-- backend/                          PYTHON + FASTAPI
+|   |-- app/
+|   |   |-- api/routes/
+|   |   |   |-- health.py
+|   |   |   |-- site.py
+|   |   |   `-- inquiries.py
+|   |   |-- core/config.py           environment config
+|   |   |-- db/                      SQLAlchemy session + seed
+|   |   |-- models/                  PostgreSQL ORM models
+|   |   |-- schemas/                 request validation
+|   |   |-- data/default_site.json   initial content seed
+|   |   `-- main.py                  FastAPI application
+|   |-- alembic/                     database migrations
+|   |-- requirements.txt
+|   `-- .env.example
+|
+|-- docker-compose.yml               POSTGRESQL
+|-- README.md
+|-- TECH_STACK.md
+|-- START_HERE.txt
+|-- setup.bat / setup.sh
+`-- run-local.bat / run-local.sh

@@ -1,0 +1,33 @@
+SOGEM FULL-STACK LOCAL PROJECT
+==============================
+
+STACK
+Frontend: React + Vite
+Backend: Python + FastAPI + SQLAlchemy
+Database: PostgreSQL
+
+FIRST TIME - WINDOWS
+1) Install Node.js, Python and Docker Desktop.
+2) Run setup.bat
+3) Run run-local.bat
+4) Open http://localhost:5173
+
+FIRST TIME - MAC/LINUX
+1) Install Node.js, Python and Docker.
+2) chmod +x setup.sh run-local.sh
+3) ./setup.sh
+4) ./run-local.sh
+5) Open http://localhost:5173
+
+ADMIN
+http://localhost:5173/admin
+Default local key: sogem-local-admin
+
+FASTAPI DOCS
+http://localhost:8000/docs
+
+MAIN EDITING FILES
+frontend/src/components/Site.jsx
+frontend/src/styles.css
+backend/app/api/routes/
+backend/app/models/
